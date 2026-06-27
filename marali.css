@@ -1,0 +1,44 @@
+.go {
+    text-align: center;
+    font-size: 25px;
+    background-color: rgb(69, 71, 73);
+    border-radius: 30px;
+    margin: 15px 20px 30px 20px;
+    text-shadow: 2px 2px 4px grey;
+    letter-spacing: 3px;
+
+
+}
+
+.yo {
+
+    background-color: rgb(253, 253, 253);
+    border-radius: 10px;
+    padding: 3px 4px;
+    /*--border-left: 30px; */
+    margin-left: 30px;
+    /*padding-left: 30px;*/
+    margin-right: 1250px;
+    color: black;
+    font-size: 20px;
+    margin-bottom: 300px;
+
+
+
+
+}
+
+
+.sss {
+    background-image: url("https://images.unsplash.com/photo-1705675451868-014a161e591b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8SGlnaC1xdWFsaXR5JTIwcGhvdG9zJTIwb2YlMjB0aGUlMjBpbnRlcmlvciUyMG9mJTIwYSUyMGNsb3RoaW5nJTIwc3RvcmV8ZW58MHx8MHx8fDA%3D");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    box-sizing: border-box;
+    margin: -8px;
+    padding: 1px;
+    background-size: 100% 100vh;
+    min-height: 100vh;
+    background-size: cover;
+    background-size: 1400px 1000px;
+}
